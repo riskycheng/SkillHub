@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node
+my-app/node_modules/
+my-app/.next/
+my-app/.env*.local
+
+# SSH keys — never commit
+*.pem
+*.key
+id_rsa*
+id_ed25519*
